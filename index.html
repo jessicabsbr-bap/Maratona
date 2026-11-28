@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atibaia | Destino Esportivo & Turismo de Eventos</title>
+    <meta name="description" content="Descubra por que Atibaia reúne clima ideal, infraestrutura hoteleira e localização estratégica para sediar grandes maratonas e eventos esportivos.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        mata: {
+                            800: '#1B4332',
+                            700: '#2D6A4F',
+                            600: '#40916C',
+                            50: '#F0F7F4',
+                        },
+                        morango: {
+                            600: '#D90429',
+                            500: '#E63946',
+                            50: '#FFF0F3',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- CSS Customizado -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-morango-500 selection:text-white">
+
+    <!-- NAVBAR -->
+    <header class="fixed top-0 w-full z-50 bg-white/90 backdrop-blur-md border-b border-slate-200/80 transition-all">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <a href="#" class="flex items-center gap-2.5 group">
+                <div class="w-10 h-10 rounded-xl bg-mata-800 text-white flex items-center justify-center font-display font-extrabold text-xl group-hover:bg-morango-600 transition-colors">
+                    A
+                </div>
+                <div>
+                    <span class="font-display font-extrabold text-lg tracking-tight text-slate-900 block leading-none">ATIBAIA</span>
+                    <span class="text-[11px] font-semibold uppercase tracking-widest text-mata-700">Destino Esportivo</span>
+                </div>
+            </a>
+
+            <!-- Links Desktop -->
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600">
+                <a href="#porque-atibaia" class="hover:text-mata-800 transition-colors">Por que Atibaia?</a>
+                <a href="#impacto-economico" class="hover:text-mata-800 transition-colors">Impacto Econômico</a>
+                <a href="#beneficios" class="hover:text-mata-800 transition-colors">Ganhos para a Cidade</a>
+                <a href="#certificacoes" class="hover:text-mata-800 transition-colors">Padrão Internacional</a>
+                <a href="#roteiro" class="hover:text-mata-800 transition-colors">Experiência</a>
+            </nav>
+
+            <div class="hidden md:flex items-center gap-3">
+                <a href="#contato" class="px-5 py-2.5 rounded-full bg-morango-600 hover:bg-morango-500 text-white text-sm font-semibold shadow-sm shadow-morango-600/20 transition-all">
+                    Apoiar Projeto
+                </a>
+            </div>
+
+            <!-- Botão Mobile -->
+            <button id="mobile-menu-btn" class="md:hidden p-2 rounded-lg text-slate-600 hover:bg-slate-100" aria-label="Abrir Menu">
+                <i data-lucide="menu" class="w-6 h-6"></i>
+            </button>
+        </div>
+
+        <!-- Menu Mobile -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200 px-4 pt-2 pb-6 space-y-3">
+            <a href="#porque-atibaia" class="block py-2 text-base font-medium text-slate-700">Por que Atibaia?</a>
+            <a href="#impacto-economico" class="block py-2 text-base font-medium text-slate-700">Impacto Econômico</a>
+            <a href="#beneficios" class="block py-2 text-base font-medium text-slate-700">Ganhos para a Cidade</a>
+            <a href="#certificacoes" class="block py-2 text-base font-medium text-slate-700">Padrão Internacional</a>
+            <a href="#roteiro" class="block py-2 text-base font-medium text-slate-700">Experiência & Roteiro</a>
+            <a href="#contato" class="block w-full text-center py-3 rounded-xl bg-morango-600 text-white font-semibold mt-4">Apoiar Projeto</a>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="relative pt-32 pb-20 lg:pt-44 lg:pb-32 overflow-hidden bg-slate-900 text-white">
+        <!-- Imagem de fundo com overlay -->
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=2000&q=80" alt="Corredores em estrada cercada por montanhas" class="w-full h-full object-cover opacity-30">
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-900 via-slate-900/75 to-mata-800/60"></div>
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl">
+                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 backdrop-blur-sm border border-white/15 text-xs font-semibold uppercase tracking-wider text-emerald-300 mb-6">
+                    <span class="w-2 h-2 rounded-full bg-morango-500 animate-pulse"></span>
+                    Estância Turística • Lei Estadual nº 17.469/2021
+                </div>
+                
+                <h1 class="font-display font-extrabold text-4xl sm:text-5xl lg:text-6xl tracking-tight leading-[1.1] mb-6">
+                    Onde o esporte encontra a serra: o próximo grande palco das corridas no Brasil.
+                </h1>
+                
+                <p class="text-lg sm:text-xl text-slate-300 leading-relaxed mb-10 max-w-2xl">
+                    A apenas 65 km de São Paulo, Atibaia une clima de 19 °C, mais de 7.000 leitos e um mercado potencial de 44 milhões de pessoas para transformar o turismo esportivo em motor econômico.
+                </p>
+
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#impacto-economico" class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-xl bg-morango-600 hover:bg-morango-500 text-white font-semibold transition-all shadow-lg shadow-morango-600/25">
+                        Explorar Potencial Econômico
+                        <i data-lucide="arrow-right" class="w-5 h-5"></i>
+                    </a>
+                    <a href="#porque-atibaia" class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-xl bg-white/10 hover:bg-white/15 backdrop-blur-sm border border-white/20 text-white font-semibold transition-all">
+                        Conhecer a Infraestrutura
+                    </a>
+                </div>
+            </div>
+
+            <!-- Barra de Métricas Hero -->
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 mt-16 pt-10 border-t border-white/15">
+                <div>
+                    <p class="font-display font-extrabold text-3xl sm:text-4xl text-white">1,5 mi</p>
+                    <p class="text-sm text-slate-300 mt-1">Visitantes recebidos por ano na estância</p>
+                </div>
+                <div>
+                    <p class="font-display font-extrabold text-3xl sm:text-4xl text-emerald-400">7.000+</p>
+                    <p class="text-sm text-slate-300 mt-1">Leitos em 41 hotéis, resorts e pousadas</p>
+                </div>
+                <div>
+                    <p class="font-display font-extrabold text-3xl sm:text-4xl text-white">44 mi</p>
+                    <p class="text-sm text-slate-300 mt-1">Pessoas vivendo num raio de 150 km</p>
+                </div>
+                <div>
+                    <p class="font-display font-extrabold text-3xl sm:text-4xl text-morango-500">19 °C</p>
+                    <p class="text-sm text-slate-300 mt-1">Temperatura média anual a 800 m de altitude</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO 1: POR QUE ATIBAIA? -->
+    <section id="porque-atibaia" class="py-20 lg:py-28 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mb-16">
+                <span class="text-xs font-bold uppercase tracking-widest text-morango-600">01 • Vantagens Competitivas</span>
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-slate-900 mt-2 mb-4">
+                    Por que Atibaia está pronta para grandes provas?
+                </h2>
+                <p class="text-slate-600 text-lg">
+                    Reconhecida com a categoria máxima do turismo paulista, a cidade combina acesso rodoviário e aéreo privilegiado com vocação consolidada para eventos.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Card 1 -->
+                <div class="p-7 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-mata-700/40 transition-all">
+                    <div class="w-12 h-12 rounded-xl bg-mata-800 text-white flex items-center justify-center mb-6">
+                        <i data-lucide="map-pin" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-xl text-slate-900 mb-3">Acesso Estratégico</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        A <strong>65 km de São Paulo</strong> pela Rod. Fernão Dias, <strong>45 km do Aeroporto de Guarulhos</strong> e <strong>60 km de Viracopos</strong>. A pouco mais de 1 hora do maior polo emissor de atletas do país.
+                    </p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="p-7 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-mata-700/40 transition-all">
+                    <div class="w-12 h-12 rounded-xl bg-morango-600 text-white flex items-center justify-center mb-6">
+                        <i data-lucide="thermometer-sun" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-xl text-slate-900 mb-3">Clima de Performance</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Situada a cerca de <strong>800 metros de altitude</strong> com média anual de <strong>19 °C</strong>, oferece condições térmicas ideais para recordes pessoais e conforto térmico em provas de longa distância.
+                    </p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="p-7 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-mata-700/40 transition-all">
+                    <div class="w-12 h-12 rounded-xl bg-mata-800 text-white flex items-center justify-center mb-6">
+                        <i data-lucide="building-2" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-xl text-slate-900 mb-3">Estrutura de Eventos</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Conta com <strong>200 salas de convenção</strong>, 3 grandes resorts, o Centro de Convenções Victor Brecheret e expansão hoteleira contínua, como o futuro Wyndham Ilhas de Atibaia (481 apartamentos).
+                    </p>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="p-7 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-mata-700/40 transition-all">
+                    <div class="w-12 h-12 rounded-xl bg-morango-600 text-white flex items-center justify-center mb-6">
+                        <i data-lucide="trending-up" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-xl text-slate-900 mb-3">Turismo em Alta</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Em 2025, o setor atingiu <strong>4.743 empregos formais</strong> (+7,5% em um ano) — ritmo mais que o dobro da média nacional (3,4%) e o triplo do Estado de São Paulo (2,1%).
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO 2: IMPACTO ECONÔMICO -->
+    <section id="impacto-economico" class="py-20 lg:py-28 bg-slate-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between mb-16 gap-6">
+                <div class="max-w-2xl">
+                    <span class="text-xs font-bold uppercase tracking-widest text-emerald-400">02 • Inteligência de Mercado</span>
+                    <h2 class="font-display font-extrabold text-3xl sm:text-4xl mt-2 mb-4">
+                        O impacto real das corridas na economia local
+                    </h2>
+                    <p class="text-slate-300 text-lg">
+                        Com 15 milhões de corredores no Brasil e 5.241 provas oficiais em 2025, o turismo esportivo movimenta bilhões quando vendido como experiência de viagem.
+                    </p>
+                </div>
+                <div class="bg-white/10 border border-white/15 rounded-2xl px-6 py-4">
+                    <span class="text-xs uppercase tracking-wider text-slate-300 block">Mercado Global (Top 50)</span>
+                    <span class="font-display font-extrabold text-2xl sm:text-3xl text-emerald-400">US$ 6 Bilhões / ano</span>
+                </div>
+            </div>
+
+            <!-- Comparativo de Cases -->
+            <div class="grid lg:grid-cols-3 gap-8">
+                <!-- Case Rio -->
+                <div class="rounded-2xl bg-slate-800/80 border border-slate-700 p-8 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-300">Referência Nacional</span>
+                            <span class="text-sm text-slate-400">70.000 inscritos</span>
+                        </div>
+                        <h3 class="font-display font-bold text-2xl mb-2">Maratona do Rio (2026)</h3>
+                        <p class="text-slate-400 text-sm mb-6">
+                            Posicionada como passeio em feriado prolongado: 3 em cada 4 atletas viajam de fora para correr.
+                        </p>
+                        <ul class="space-y-3 text-sm border-t border-slate-700 pt-5">
+                            <li class="flex justify-between"><span class="text-slate-400">Impacto Econômico:</span> <strong class="text-white">R$ 711 milhões</strong></li>
+                            <li class="flex justify-between"><span class="text-slate-400">Ocupação Hoteleira:</span> <strong class="text-emerald-400">80%</strong></li>
+                            <li class="flex justify-between"><span class="text-slate-400">Gasto Médio / Atleta:</span> <strong class="text-white">R$ 1.734</strong></li>
+                            <li class="flex justify-between"><span class="text-slate-400">Empregos Gerados:</span> <strong class="text-white">6.800 postos</strong></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Case Balneário Camboriú -->
+                <div class="rounded-2xl bg-slate-800/80 border border-slate-700 p-8 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-sky-500/20 text-sky-300">Porte Similar (139 mil hab.)</span>
+                            <span class="text-sm text-slate-400">5.000 atletas</span>
+                        </div>
+                        <h3 class="font-display font-bold text-2xl mb-2">Balneário Camboriú (SC)</h3>
+                        <p class="text-slate-400 text-sm mb-6">
+                            Cidade com população próxima à de Atibaia (158 mil hab.) que atraiu corredores de 17 estados e países vizinhos.
+                        </p>
+                        <ul class="space-y-3 text-sm border-t border-slate-700 pt-5">
+                            <li class="flex justify-between"><span class="text-slate-400">Formato Estratégico:</span> <strong class="text-white">Meia Maratona</strong></li>
+                            <li class="flex justify-between"><span class="text-slate-400">Alcance Geográfico:</span> <strong class="text-sky-300">17 estados + Mercosul</strong></li>
+                            <li class="flex justify-between"><span class="text-slate-400">Modelo de Hospedagem:</span> <strong class="text-white">Rede de Hotéis Oficiais</strong></li>
+                            <li class="flex justify-between"><span class="text-slate-400">Case Praia Grande (SP):</span> <strong class="text-white">+R$ 5 mi / 500 empregos</strong></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Projeção Atibaia -->
+                <div class="rounded-2xl bg-gradient-to-br from-mata-800 to-slate-800 border-2 border-emerald-500/50 p-8 flex flex-col justify-between relative overflow-hidden">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-morango-600 text-white">Simulação Conservadora</span>
+                            <span class="text-sm text-emerald-200">3.000 turistas</span>
+                        </div>
+                        <h3 class="font-display font-bold text-2xl mb-2">Cenário para Atibaia</h3>
+                        <p class="text-emerald-100/80 text-sm mb-6">
+                            Considerando apenas 3 mil corredores visitantes gastando a média comprovada do turismo de corrida:
+                        </p>
+                        <div class="p-4 rounded-xl bg-black/25 border border-white/10 mb-6">
+                            <span class="text-xs uppercase tracking-wider text-emerald-300 block">Injeção Direta Estimada</span>
+                            <span class="font-display font-extrabold text-3xl sm:text-4xl text-white">R$ 5,2 Milhões</span>
+                            <span class="text-xs text-slate-300 block mt-1">Em um único fim de semana de evento</span>
+                        </div>
+                        <ul class="space-y-2.5 text-sm text-emerald-100">
+                            <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0"></i> Salto da ocupação hoteleira (hoje em 65%)</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0"></i> Aumento na arrecadação de ISS e comércio</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO 3: O QUE ATIBAIA GANHA -->
+    <section id="beneficios" class="py-20 lg:py-28 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-xs font-bold uppercase tracking-widest text-morango-600">03 • Legado Multifacetado</span>
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-slate-900 mt-2 mb-4">
+                    Muito além da linha de chegada
+                </h2>
+                <p class="text-slate-600 text-lg">
+                    Um evento recorrente no calendário oficial gera retorno financeiro imediato e deixa legado social duradouro para os moradores.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Pilar 1 -->
+                <div class="bg-white rounded-2xl p-8 shadow-sm border border-slate-200/70">
+                    <div class="w-12 h-12 rounded-xl bg-emerald-50 text-mata-800 flex items-center justify-center mb-6">
+                        <i data-lucide="hotel" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-xl text-slate-900 mb-3">Hotelaria & Comércio Local</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                        Com ocupação média atual de 65%, a rede hoteleira tem capacidade ociosa pronta para absorver atletas e famílias, podendo atingir picos de <strong>80% a 90%</strong> como ocorre no Rio e em Porto Alegre.
+                    </p>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Restaurantes, bares e lojas ao longo do percurso registram forte alta de vendas (em Nova York, pequenos comércios crescem +40% no dia da prova).
+                    </p>
+                </div>
+
+                <!-- Pilar 2 -->
+                <div class="bg-white rounded-2xl p-8 shadow-sm border border-slate-200/70">
+                    <div class="w-12 h-12 rounded-xl bg-morango-50 text-morango-600 flex items-center justify-center mb-6">
+                        <i data-lucide="heart-pulse" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-xl text-slate-900 mb-3">Saúde Pública & Base Esportiva</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                        No Brasil, <strong>81% dos jovens de 11 a 17 anos são sedentários</strong>. Provas participativas de 5 km, 10 km, treinos abertos e corridas infantis engajam a população local.
+                    </p>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Fortalece assessorias de corrida, clubes locais e a Secretaria de Esportes com uma meta anual fixa para a comunidade.
+                    </p>
+                </div>
+
+                <!-- Pilar 3 -->
+                <div class="bg-white rounded-2xl p-8 shadow-sm border border-slate-200/70">
+                    <div class="w-12 h-12 rounded-xl bg-emerald-50 text-mata-800 flex items-center justify-center mb-6">
+                        <i data-lucide="globe" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-xl text-slate-900 mb-3">Projeção Institucional & Marca</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                        Corridas de rua geram mídia espontânea qualificada, atraindo patrocinadores nacionais e associando Atibaia a saúde, natureza e bem-estar.
+                    </p>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Integra-se à vocação já existente da cidade em esportes outdoor, somando-se ao prestígio do <em>Pedra Grande Ultra Trail Challenge</em> (certificado ITRA).
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO 4: RECONHECIMENTO INTERNACIONAL -->
+    <section id="certificacoes" class="py-20 lg:py-28 bg-white border-y border-slate-200/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mb-16">
+                <span class="text-xs font-bold uppercase tracking-widest text-mata-700">04 • Roadmap Técnico</span>
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-slate-900 mt-2 mb-4">
+                    Caminho para o reconhecimento internacional
+                </h2>
+                <p class="text-slate-600 text-lg">
+                    A evolução institucional ocorre edição após edição, começando pela meia maratona em circuito fechado (como no Lago do Major) para atender às normas técnicas de altimetria.
+                </p>
+            </div>
+
+            <!-- Timeline em 4 Passos -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6 relative">
+                <!-- Etapa 1 -->
+                <div class="relative p-6 rounded-2xl bg-slate-50 border border-slate-200">
+                    <span class="inline-block px-3 py-1 rounded-full bg-mata-800 text-white text-xs font-bold mb-4">Ano 1 • Estadual</span>
+                    <h3 class="font-display font-bold text-lg text-slate-900 mb-2">Permit Bronze (FPA)</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Homologação junto à Federação Paulista de Atletismo com medição oficial, arbitragem e solicitação com 70 dias de antecedência (taxa de até R$ 4.500).
+                    </p>
+                </div>
+
+                <!-- Etapa 2 -->
+                <div class="relative p-6 rounded-2xl bg-slate-50 border border-slate-200">
+                    <span class="inline-block px-3 py-1 rounded-full bg-mata-700 text-white text-xs font-bold mb-4">Ano 2 • Nacional</span>
+                    <h3 class="font-display font-bold text-lg text-slate-900 mb-2">Permits Prata e Ouro (CBAt)</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Entrada no calendário oficial da Confederação Brasileira de Atletismo, incluindo estrutura de controle antidoping e maior visibilidade para atletas de elite.
+                    </p>
+                </div>
+
+                <!-- Etapa 3 -->
+                <div class="relative p-6 rounded-2xl bg-slate-50 border border-slate-200">
+                    <span class="inline-block px-3 py-1 rounded-full bg-morango-600 text-white text-xs font-bold mb-4">Índice Global</span>
+                    <h3 class="font-display font-bold text-lg text-slate-900 mb-2">Certificação AIMS & Boston</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Aferição por medidor credenciado AIMS/World Athletics. Com isso, o tempo obtido em Atibaia passa a valer como <strong>índice oficial para a Maratona de Boston</strong>.
+                    </p>
+                </div>
+
+                <!-- Etapa 4 -->
+                <div class="relative p-6 rounded-2xl bg-mata-50 border border-mata-700/30">
+                    <span class="inline-block px-3 py-1 rounded-full bg-slate-900 text-white text-xs font-bold mb-4">Ano 3+ • Selo Mundial</span>
+                    <h3 class="font-display font-bold text-lg text-slate-900 mb-2">World Athletics Label</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Após duas edições seguidas, a prova torna-se apta ao selo internacional da World Athletics (cronometragem por chip, direção médica e antidoping), projetando Atibaia no mapa global.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO 5: ROTEIRO E EXPERIÊNCIA (ABAS INTERATIVAS) -->
+    <section id="roteiro" class="py-20 lg:py-28 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between mb-12 gap-6">
+                <div class="max-w-2xl">
+                    <span class="text-xs font-bold uppercase tracking-widest text-morango-600">05 • Turismo de Experiência</span>
+                    <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-slate-900 mt-2 mb-4">
+                        Um fim de semana completo para corredores e famílias
+                    </h2>
+                    <p class="text-slate-600 text-lg">
+                        Cada diária adicional multiplica o retorno econômico. O evento une esporte, gastronomia, cultura e ecoturismo.
+                    </p>
+                </div>
+
+                <!-- Botões das Abas -->
+                <div class="inline-flex p-1.5 rounded-xl bg-slate-200/80 self-start">
+                    <button class="tab-btn active px-5 py-2.5 rounded-lg text-sm font-bold transition-all bg-white text-slate-900 shadow-sm" data-tab="sexta">
+                        Sexta-feira
+                    </button>
+                    <button class="tab-btn px-5 py-2.5 rounded-lg text-sm font-bold transition-all text-slate-600 hover:text-slate-900" data-tab="sabado">
+                        Sábado
+                    </button>
+                    <button class="tab-btn px-5 py-2.5 rounded-lg text-sm font-bold transition-all text-slate-600 hover:text-slate-900" data-tab="domingo">
+                        Domingo
+                    </button>
+                </div>
+            </div>
+
+            <!-- Conteúdo das Abas -->
+            <div class="bg-white rounded-3xl p-8 lg:p-12 shadow-sm border border-slate-200/80">
+                <!-- Aba Sexta -->
+                <div id="tab-sexta" class="tab-content grid lg:grid-cols-2 gap-10 items-center">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-mata-700">Chegada & Acolhimento</span>
+                        <h3 class="font-display font-extrabold text-2xl sm:text-3xl text-slate-900 mt-1 mb-4">
+                            Expo Corrida & Jantar de Massas
+                        </h3>
+                        <p class="text-slate-600 leading-relaxed mb-6">
+                            A recepção aos atletas começa na sexta-feira para estimular a hospedagem antecipada nos resorts e hotéis-fazenda parceiros.
+                        </p>
+                        <ul class="space-y-4">
+                            <li class="flex items-start gap-3">
+                                <div class="w-6 h-6 rounded-full bg-mata-50 text-mata-800 flex items-center justify-center shrink-0 mt-0.5"><i data-lucide="package" class="w-3.5 h-3.5"></i></div>
+                                <div>
+                                    <strong class="text-slate-900 block text-sm">Retirada de Kits & Feira Esportiva</strong>
+                                    <span class="text-slate-600 text-sm">No Centro de Convenções Victor Brecheret, com expositores locais e identidade visual inspirada nos morangos e flores de Atibaia.</span>
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <div class="w-6 h-6 rounded-full bg-morango-50 text-morango-600 flex items-center justify-center shrink-0 mt-0.5"><i data-lucide="utensils" class="w-3.5 h-3.5"></i></div>
+                                <div>
+                                    <strong class="text-slate-900 block text-sm">Circuito Gastronômico Pré-Prova</strong>
+                                    <span class="text-slate-600 text-sm">Festival de massas integrado aos restaurantes da Avenida Lucas Nogueira Garcez.</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="rounded-2xl overflow-hidden h-72 lg:h-80 bg-slate-100">
+                        <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=1000&q=80" alt="Preparação e entrega de kits de corrida" class="w-full h-full object-cover">
+                    </div>
+                </div>
+
+                <!-- Aba Sábado -->
+                <div id="tab-sabado" class="tab-content hidden grid lg:grid-cols-2 gap-10 items-center">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-morango-600">Família & Cultura Local</span>
+                        <h3 class="font-display font-extrabold text-2xl sm:text-3xl text-slate-900 mt-1 mb-4">
+                            Provas Participativas & Agroturismo
+                        </h3>
+                        <p class="text-slate-600 leading-relaxed mb-6">
+                            Enquanto os corredores da prova principal descansam, toda a família vivencia os atrativos que fazem de Atibaia a Capital Nacional do Morango.
+                        </p>
+                        <ul class="space-y-4">
+                            <li class="flex items-start gap-3">
+                                <div class="w-6 h-6 rounded-full bg-mata-50 text-mata-800 flex items-center justify-center shrink-0 mt-0.5"><i data-lucide="smile" class="w-3.5 h-3.5"></i></div>
+                                <div>
+                                    <strong class="text-slate-900 block text-sm">Corrida Kids & Provas Curtas no Lago do Major</strong>
+                                    <span class="text-slate-600 text-sm">Integração entre moradores e visitantes em um dos cartões-postais mais acessíveis da cidade.</span>
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <div class="w-6 h-6 rounded-full bg-morango-50 text-morango-600 flex items-center justify-center shrink-0 mt-0.5"><i data-lucide="flower-2" class="w-3.5 h-3.5"></i></div>
+                                <div>
+                                    <strong class="text-slate-900 block text-sm">Roteiro dos Morangos, Flores e Cervejas</strong>
+                                    <span class="text-slate-600 text-sm">Colheita no Bairro dos Pires, visita ao Parque das Águas (Jardim Japonês), Centro Histórico (Igreja Matriz de 1665) e Rota Cervejeira.</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="rounded-2xl overflow-hidden h-72 lg:h-80 bg-slate-100">
+                        <img src="https://images.unsplash.com/photo-1464965911861-746a04b4bca6?auto=format&fit=crop&w=1000&q=80" alt="Morangos frescos colhidos em Atibaia" class="w-full h-full object-cover">
+                    </div>
+                </div>
+
+                <!-- Aba Domingo -->
+                <div id="tab-domingo" class="tab-content hidden grid lg:grid-cols-2 gap-10 items-center">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-mata-700">O Grande Dia</span>
+                        <h3 class="font-display font-extrabold text-2xl sm:text-3xl text-slate-900 mt-1 mb-4">
+                            Prova Principal, Pedra Grande & Recovery
+                        </h3>
+                        <p class="text-slate-600 leading-relaxed mb-6">
+                            Largada nas primeiras horas da manhã aproveitando o frescor da serra, seguida de lazer e recuperação pós-prova.
+                        </p>
+                        <ul class="space-y-4">
+                            <li class="flex items-start gap-3">
+                                <div class="w-6 h-6 rounded-full bg-morango-50 text-morango-600 flex items-center justify-center shrink-0 mt-0.5"><i data-lucide="medal" class="w-3.5 h-3.5"></i></div>
+                                <div>
+                                    <strong class="text-slate-900 block text-sm">Largada e Chegada no Lago do Major</strong>
+                                    <span class="text-slate-600 text-sm">Percurso rápido e técnico com medalha temática exclusiva celebrando a identidade de Atibaia.</span>
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <div class="w-6 h-6 rounded-full bg-mata-50 text-mata-800 flex items-center justify-center shrink-0 mt-0.5"><i data-lucide="mountain" class="w-3.5 h-3.5"></i></div>
+                                <div>
+                                    <strong class="text-slate-900 block text-sm">Pedra Grande & Spa nos Hotéis-Fazenda</strong>
+                                    <span class="text-slate-600 text-sm">Subida aos 1.450 m da Pedra Grande para contemplação e voo livre, ou recovery completo em resorts como Tauá, Bourbon e Hípica Atibaia.</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="rounded-2xl overflow-hidden h-72 lg:h-80 bg-slate-100">
+                        <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1000&q=80" alt="Vista panorâmica das montanhas" class="w-full h-full object-cover">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CALL TO ACTION / CONTATO -->
+    <section id="contato" class="py-20 bg-mata-800 text-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="font-display font-extrabold text-3xl sm:text-4xl mb-4">
+                Vamos colocar Atibaia na rota das grandes corridas?
+            </h2>
+            <p class="text-emerald-100 text-lg mb-8 max-w-2xl mx-auto">
+                Entre em contato para receber o estudo completo de viabilidade, parcerias hoteleiras e oportunidades de patrocínio institucional.
+            </p>
+            <form id="lead-form" class="max-w-lg mx-auto flex flex-col sm:flex-row gap-3">
+                <input type="email" required placeholder="Seu melhor e-mail corporativo" class="flex-1 px-5 py-4 rounded-xl bg-white text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-morango-500">
+                <button type="submit" class="px-7 py-4 rounded-xl bg-morango-600 hover:bg-morango-500 font-bold text-white transition-all shrink-0">
+                    Solicitar Dossiê
+                </button>
+            </form>
+            <p id="form-feedback" class="text-sm text-emerald-300 mt-4 hidden">
+                Obrigado! O dossiê estratégico foi enviado para o seu e-mail.
+            </p>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-slate-950 text-slate-400 py-12 border-t border-slate-900 text-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div>
+                <span class="font-display font-bold text-white text-base">ATIBAIA DESTINO ESPORTIVO</span>
+                <p class="text-xs text-slate-500 mt-1">
+                    Baseado em dados públicos: Lei Estadual nº 17.469/2021, Brand Finance, CBAt, World Athletics, ITRA e Secretaria de Turismo de SP.
+                </p>
+            </div>
+            <div class="flex gap-6 text-xs">
+                <a href="#porque-atibaia" class="hover:text-white transition-colors">Infraestrutura</a>
+                <a href="#impacto-economico" class="hover:text-white transition-colors">Dados Econômicos</a>
+                <a href="#certificacoes" class="hover:text-white transition-colors">Certificações</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
